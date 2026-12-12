@@ -1,0 +1,6 @@
+{
+  "name": "Bright Future Public School Faisalabad",
+  "description": "Official parent-friendly website for Bright Future Public School Faisalabad serving Playgroup to Class 10 with school timings 8:00 AM to 2:00 PM, fee structure, faculty directory, gallery, and online admissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
